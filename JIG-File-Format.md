@@ -292,7 +292,7 @@ Optional settings associated with the optimisation scheme are available. Any set
     OPTM_DUAL = BOOL
 ````
 
-### `OPTIONAL fields (MISC):
+### `OPTIONAL fields (MISC):`
 
 Optional miscellaneous settings are also available. Any settings omitted revert to their default values.
 ````
