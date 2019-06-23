@@ -1,4 +1,4 @@
-`*.jig` files are used by `JIGSAW` to store user-defined configuration settings. An unstructured text-file format is used, consisting of keyword-value pairs. user-defined configurations may be passed to `JIGSAW` via the command-line: 
+`*.jig` files are used by `JIGSAW` to store user-defined configuration settings. An unstructured text-file format is used, consisting of keyword-value pairs. User-defined configurations may be passed to `JIGSAW` via the command-line: 
 ````
 >> .\jigsaw JIG-FILE-NAME.jig
 ````
