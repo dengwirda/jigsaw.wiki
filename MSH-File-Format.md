@@ -136,7 +136,7 @@ The `coord` segment describes the spatial discretisation for structured `grid` o
 
 ### `VALUE segment`
 
-The `value` segment describes a set of floating-point values associated with the vertices of unstructured `mesh` or structured `grid` objects. The `value` segment consists of `n` contiguous lines of data. Each `value` entry contains a set of `m` floating-point values `v1,...,vm` associated with a given vertex. The `k-th` line of values is associated with the `k-th` vertex in the `mesh`/`grid` object. The vertices of structured `grid` objects are labeled in column-wise order.
+The `value` segment describes a set of floating-point "function values" associated with the vertices of unstructured `mesh` or structured `grid` objects. The `value` segment consists of `n` contiguous lines of data. Each `value` entry contains a set of `m` floating-point values `v1,...,vm` associated with a given vertex. Typically, `m = 1`. The `k-th` line of data is associated with the `k-th` vertex in the `mesh`/`grid` object. The vertices of structured `grid` objects are labeled in column-wise order.
 ````
 #   VALUE segment
 
@@ -149,9 +149,24 @@ The `value` segment describes a set of floating-point values associated with the
     V_k0; V_k1; ...; V_km
 ````
 
+### `SLOPE segment`
+
+The `slope` segment describes a set of floating-point "gradient-limits" associated with the vertices of unstructured `mesh` or structured `grid` objects. The `slope` segment consists of `n` contiguous lines of data. Each `slope` entry contains a set of `m` floating-point values `g1,...,gm` associated with a given vertex. Typically, `m = 1`. The `k-th` line of data is associated with the `k-th` vertex in the `mesh`/`grid` object. The vertices of structured `grid` objects are labeled in column-wise order.
+````
+#   SLOPE segment
+
+    SLOPE = NROW; NVAL
+    G_00; G_01; ...; G_0m
+    G_10; G_11; ...; G_1m
+
+    ...
+
+    G_k0; G_k1; ...; G_km
+````
+
 ### `POWER segment`
 
-The `power` segment describes a set of floating-point values associated with the vertices of "regular" tessellations. The `power` segment consists of `n` contiguous lines of data. Each `power` entry contains a set of `m` floating-point values `p1,...,pm` associated with a given vertex. The `k-th` line of values is associated with the `k-th` vertex in the `mesh` object. 
+The `power` segment describes a set of floating-point "weights" associated with the vertices of "regular" tessellations. The `power` segment consists of `n` contiguous lines of data. Each `power` entry contains a set of `m` floating-point values `p1,...,pm` associated with a given vertex. Typically, `m = 1`. The `k-th` line of data is associated with the `k-th` vertex in the `mesh` object. 
 ````
 #   POWER segment
 
