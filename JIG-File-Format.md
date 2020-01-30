@@ -246,6 +246,17 @@ Optional settings associated with the refinement scheme are available. Any setti
 
 Optional settings associated with the optimisation scheme are available. Any settings omitted revert to their default values.
 ````
+#   OPTM_KERN - {default = 'odt+dqdx'} mesh optimisation
+#   kernel, choice of an Optimal Delaunay Tessellation
+#   strategy (KERN='odt+dqdx') or a Centroidal Voronoi
+#   Tessellation method (KERN='cvt+dqdx'). In both cases
+#   a hybrid formulation is employed, using a "blend" of
+#   ODT/CVT updates, and gradients of a "fall-back" mesh
+#   quality function Q.
+
+    OPTM_KERN = CHAR
+````
+````
 #   OPTM_ITER - {default=16} max. number of mesh optim-
 #   isation iterations. Set ITER=N to see progress after 
 #   N iterations. 
