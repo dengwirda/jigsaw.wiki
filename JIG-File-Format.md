@@ -270,6 +270,24 @@ Optional settings associated with the optimisation scheme are available. Any set
     OPTM_COST = SKEW-COS
 ````
 ````
+#   OPTM_BETA - {default=0.4950} "momentum"-type weight
+#   for gradient descent updates, such that
+#   DX' = BETA * DX(K-1) + (1-BETA) * DX(K).
+#   Momentum typically improves the convergence of mesh
+#   optimisation.
+
+    OPTM_BETA = REAL
+````
+````
+#   OPTM_ZETA - {default=0.8250} "momentum"-type weight
+#   for search direction updates, such that
+#   DX* = ZETA * DX' (K) + (1-ZETA) * DX(K).
+#   Momentum typically improves the convergence of mesh
+#   optimisation.
+  
+    OPTM_ZETA = REAL
+````
+````
 #   OPTM_ITER - {default=16} max. number of mesh optim-
 #   isation iterations. Set ITER=N to see progress after 
 #   N iterations. 
@@ -325,5 +343,11 @@ Optional miscellaneous settings are also available. Any settings omitted revert 
 
     VERBOSITY = UINT
 ````
+````
+#   NUMTHREAD - {default=0} control for thread-parallel
+#   implementations. Set NUMTHREAD <= 0 to autodetect a
+#   machine's max-thread allocation.
 
+    NUMTHREAD = UINT
+````
 
