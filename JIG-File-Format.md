@@ -267,7 +267,7 @@ Optional settings associated with the optimisation scheme are available. Any set
 #   angles, and may be useful for staggered primal-dual 
 #   tessellations.
 
-    OPTM_COST = SKEW-COS
+    OPTM_COST = CHAR
 ````
 ````
 #   OPTM_BETA - {default=0.4950} "momentum"-type weight
